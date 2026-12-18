@@ -25,7 +25,7 @@ The `PhoneCharacterController.cs` script controls the 3D character using the mob
 - **Jump:** A sudden change in accelerometer readings activates the Jump animation when it exceeds the configured threshold.
 - **Animations:** The `RFA_Animator` controller manages the character's animations. The `InputX` and `InputY` parameters control directional movement animations, while Trigger and Bool parameters activate actions such as Attack, Jump and Death.
 
-![Part 2 - Character demonstration](part2.gif)
+![Part 2 - Character demonstration](part_2.gif)
 
 # Parte 1 – Sensores móviles
 
@@ -54,4 +54,4 @@ El script `PhoneCharacterController.cs` controla al personaje 3D utilizando los 
 - **Jump:** Un cambio brusco en los valores del acelerómetro activa la animación Jump cuando supera el umbral configurado.
 - **Animaciones:** El controlador `RFA_Animator` gestiona las animaciones del personaje. Los parámetros `InputX` e `InputY` controlan las animaciones de movimiento, mientras que los parámetros Trigger y Bool activan acciones como Attack, Jump y Death.
 
-![Parte 2 - Demostración del personaje](part2.gif)
+![Parte 2 - Demostración del personaje](part_2.gif)
