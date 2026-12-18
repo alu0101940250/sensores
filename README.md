@@ -9,6 +9,10 @@ The application uses Unity's sensor APIs to read information from the mobile dev
 
 The sensor values are continuously updated and displayed on the screen using Unity UI text components.
 
+![Part 1 - Sensor demonstration 1](part1_1.gif)
+
+![Part 1 - Sensor demonstration 2](part1_2.gif)
+
 # Part 2 – Character Control
 
 The `PhoneCharacterController.cs` script controls the 3D character using the mobile device's sensors and touchscreen.
@@ -21,6 +25,8 @@ The `PhoneCharacterController.cs` script controls the 3D character using the mob
 - **Jump:** A sudden change in accelerometer readings activates the Jump animation when it exceeds the configured threshold.
 - **Animations:** The `RFA_Animator` controller manages the character's animations. The `InputX` and `InputY` parameters control directional movement animations, while Trigger and Bool parameters activate actions such as Attack, Jump and Death.
 
+![Part 2 - Character demonstration](part2.gif)
+
 # Parte 1 – Sensores móviles
 
 La aplicación utiliza las API de sensores de Unity para obtener información del dispositivo móvil.
@@ -31,6 +37,10 @@ La aplicación utiliza las API de sensores de Unity para obtener información de
 - **GPS:** Lee la posición geográfica del dispositivo (latitud y longitud).
 
 Los valores de los sensores se actualizan continuamente y se muestran en pantalla mediante componentes de texto de la interfaz de Unity.
+
+![Parte 1 - Demostración de sensores 1](part1_1.gif)
+
+![Parte 1 - Demostración de sensores 2](part1_2.gif)
 
 # Parte 2 – Control del personaje
 
@@ -43,3 +53,5 @@ El script `PhoneCharacterController.cs` controla al personaje 3D utilizando los 
 - **Attack:** Al tocar la pantalla se activa la animación Attack mediante un Trigger del Animator.
 - **Jump:** Un cambio brusco en los valores del acelerómetro activa la animación Jump cuando supera el umbral configurado.
 - **Animaciones:** El controlador `RFA_Animator` gestiona las animaciones del personaje. Los parámetros `InputX` e `InputY` controlan las animaciones de movimiento, mientras que los parámetros Trigger y Bool activan acciones como Attack, Jump y Death.
+
+![Parte 2 - Demostración del personaje](part2.gif)
